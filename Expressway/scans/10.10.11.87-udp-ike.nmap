@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Sun Sep 21 19:27:26 2025 as: nmap -Pn -n -sU -p 500,4500,1701 --open --reason -sV --script ike-version -oA scans/10.10.11.87-udp-ike 10.10.11.87
+Nmap scan report for 10.10.11.87
+Host is up, received user-set (0.034s latency).
+Not shown: 1 closed udp port (port-unreach)
+PORT     STATE         SERVICE   REASON              VERSION
+500/udp  open          isakmp?   udp-response ttl 62
+4500/udp open|filtered nat-t-ike no-response
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Sep 21 19:29:30 2025 -- 1 IP address (1 host up) scanned in 124.71 seconds

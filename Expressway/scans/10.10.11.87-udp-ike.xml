@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Sun Sep 21 19:27:26 2025 as: nmap -Pn -n -sU -p 500,4500,1701 -&#45;open -&#45;reason -sV -&#45;script ike-version -oA scans/10.10.11.87-udp-ike 10.10.11.87 -->
+<nmaprun scanner="nmap" args="nmap -Pn -n -sU -p 500,4500,1701 -&#45;open -&#45;reason -sV -&#45;script ike-version -oA scans/10.10.11.87-udp-ike 10.10.11.87" start="1758500846" startstr="Sun Sep 21 19:27:26 2025" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="udp" protocol="udp" numservices="3" services="500,1701,4500"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1758500846" endtime="1758500970"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="10.10.11.87" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="1">
+<extrareasons reason="port-unreach" count="1" proto="udp" ports="1701"/>
+</extraports>
+<port protocol="udp" portid="500"><state state="open" reason="udp-response" reason_ttl="62"/><service name="isakmp" method="table" conf="3"/></port>
+<port protocol="udp" portid="4500"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="nat-t-ike" method="table" conf="3"/></port>
+</ports>
+<times srtt="33916" rttvar="25619" to="136392"/>
+</host>
+<runstats><finished time="1758500970" timestr="Sun Sep 21 19:29:30 2025" summary="Nmap done at Sun Sep 21 19:29:30 2025; 1 IP address (1 host up) scanned in 124.71 seconds" elapsed="124.71" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
